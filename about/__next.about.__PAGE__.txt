@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/form-mechanism/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:"/form-mechanism/_next/static/chunks/450bjd4moqxvi.js"
+c:I[2894,["$2","$b"],"Header"]
+d:I[22016,["$2","$b"],""]
+e:I[2894,["$2","$b"],"Arrow"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+:HL["/form-mechanism/_next/static/chunks/1odorovu3433j.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Lc",null,{"active":"about"}],["$","main",null,{"className":"essay pad","children":[["$","div",null,{"className":"micro","children":[["$","i",null,{}]," ABOUT THE RESEARCH"]}],["$","h1",null,{"children":"形与机"}],["$","h2",null,{"children":"十年、二十年后，机械身体会带着怎样的地域记忆？"}],["$","p",null,{"children":"一根穿过竹节的线，一排彼此覆盖的甲片，一组悬在肩侧的银铃。我们从人与器物接触的地方出发，观察传统工艺怎样处理弯曲、连接和运动。"}],["$","h3",null,{"children":"■　实物档案"}],["$","p",null,{"children":["首批 ",65," ","件造物按用途整理。器物名称采用便于辨识的中文描述，年代、归属、材料与影像来源见各件条目。可在详情页访问馆方资料。"]}],["$","h3",null,{"children":"◇　机械推演"}],["$","p",null,{"children":"六种构造是本项目的观察视角，并非原有民俗分类。场景图由 AI 辅助生成，景观是想象的环境，不指代实物产地。三维模型与合成音效用于演示设计假设，不是对原物、礼仪声音或力学性能的复原。"}],["$","h3",null,{"children":"比较与装配"}],["$","p",null,{"children":"各取三件造物来讨论同一个问题。在相同视角和行程下观察变化，再去掉材质差异。统一后的尺寸和运动不等于馆藏实测数据。实验室允许将六组构件组合到同一半身骨架上，每件都能追溯到具体来源。组合不代表某个民族的传统。方案只保存在当前浏览器中。"}],["$","h3",null,{"children":"图片使用"}],["$","p",null,{"children":"本站仅展示开放授权的馆藏照片，其余条目以文字资料卡呈现。每件实物均附原始资料链接。"}],["$","$Ld",null,{"className":"btn","href":"/archive","children":["查阅原物 ",["$","$Le",null,{}]]}]]}]],[["$","script","script-0",{"src":"/form-mechanism/_next/static/chunks/450bjd4moqxvi.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$6"}}]]
+7:[["children",{"s":"about","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/form-mechanism/_next/static/chunks/1odorovu3433j.css","precedence":"next"}],["$","script","script-0",{"src":"/form-mechanism/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"形与机｜机械民俗志 · Mechanical Folklore"}],["$","meta","1",{"name":"description","content":"从真实器物到局部机械推演，一项关于身体与造物的交互研究。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$6"}},"u":"$@18","b":"L1TjLH8IAe2P1iaCov5NN"}
+11:null
+6:300
+18:true
+6:C
+8:"$undefined"
+5:"$undefined"
+17:"$undefined"
+12:"$undefined"
