@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900"><rect width="900" height="900" fill="#e9e7e1"/><g fill="#181a1b" font-family="sans-serif" text-anchor="middle"><path stroke="#bc4129" stroke-width="6" d="M425 218h50"/><text x="450" y="280" font-size="24">实物档案　/　39</text><text x="450" y="421" font-size="50">纳顿庄稼其面具</text><text x="450" y="546" font-size="27">土族　·　头部装饰</text><text x="450" y="632" font-size="21">民族文化宫博物馆</text><text x="450" y="678" font-size="21">图像请见原馆资料</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+    <rect width="900" height="900" fill="#e9e7e1"/>
+    <g fill="#181a1b" font-family="sans-serif" text-anchor="middle">
+      <path stroke="#bc4129" stroke-width="6" d="M425 218h50"/>
+      <text x="450" y="280" font-size="24">馆藏资料卡　/　39</text>
+      <text x="450" y="421" font-size="50">纳顿庄稼其面具</text>
+      <text x="450" y="546" font-size="27">土族　·　头部装饰</text>
+      <text x="450" y="632" font-size="23">民族文化宫博物馆</text>
+      <text x="450" y="678" font-size="21">馆藏照片请见馆方页面</text>
+    </g>
+  </svg>
