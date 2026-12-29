@@ -1,0 +1,5 @@
+:HL["/form-mechanism/_next/static/chunks/2_hzcbz9qokv3.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"lisu-shell","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"archive","h":96,"c":"$Q2"}]]
+0:{"b":"RZh-rpah-0i1LA1myxJgV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
